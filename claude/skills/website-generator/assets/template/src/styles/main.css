@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color: var(--text-primary);
+  background-color: var(--bg-page);
+  line-height: 1.6;
+  overflow: hidden;
+  height: 100vh;
+}
+
+#app {
+  height: 100vh;
+  overflow: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: var(--primary-color);
+}
+
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+}
+
+.page-content {
+  min-height: calc(100vh - var(--header-height) - var(--footer-height));
+  padding: var(--spacing-xl) 0;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  :root {
+    --container-width: 100%;
+    --header-height: 50px;
+  }
+
+  .container {
+    padding: 0 var(--spacing-sm);
+  }
+
+  .page-content {
+    padding: var(--spacing-lg) 0;
+  }
+}
+
+/* Element Plus 滚动条样式定制 */
+.el-scrollbar__bar {
+  opacity: 0.6;
+  transition: opacity 0.3s;
+}
+
+.el-scrollbar__bar:hover {
+  opacity: 1;
+}
+
+.el-scrollbar__thumb {
+  background-color: rgba(144, 147, 153, 0.3);
+  border-radius: 4px;
+}
+
+.el-scrollbar__thumb:hover {
+  background-color: rgba(144, 147, 153, 0.5);
+}
+
+/* 隐藏所有原生滚动条 */
+* {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+*::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
