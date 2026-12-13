@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "AI 辅助评审"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "AI 辅助评审 · 绝对值 AI"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "明标尺"
+    }
+  ]
+}
