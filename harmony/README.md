@@ -1,16 +1,30 @@
-# HarmonyOS 原生应用源码
+# 四款 HarmonyOS 原生应用源码
 
-4 个鸿蒙原生应用，按项目分目录存放。仅包含源码与配置，已剔除构建产物、依赖包与签名材料。
+本仓库公开个人开发者**李可成**（GitHub：`Nickerson756`，昵称「尼克森」）独立开发的 4 款 HarmonyOS 原生应用源码，用于技术分享与成果核验。
 
-| 项目 | 文件数 | 来源目录 |
-| --- | ---: | --- |
-| `MingBiaoChi` | 36 | `/Users/nickerson/HarmonyProjects/MingBiaoChi` |
-| `XunBiaoJing` | 36 | `/Users/nickerson/HarmonyProjects/XunBiaoJing` |
-| `YanZhenLu` | 36 | `/Users/nickerson/HarmonyProjects/YanZhenLu` |
-| `DianJiYuan` | 33 | `/Users/nickerson/DevEcoStudioProjects/DianJiYuan` |
+## 应用一览
 
-## 说明
+| 应用 | 目录 | 定位 | AppGallery 官方详情页 |
+| --- | --- | --- | --- |
+| 明标尺 | `MingBiaoChi/` | AI 辅助评审工作台：文件录入 → 解析评分 → 供应商画像 → 证据回链 → 本机持久化 | 待补：从华为开发者后台复制详情页链接 |
+| 寻标镜 | `XunBiaoJing/` | AI 标讯工作台：发现标讯 → 匹配理由/资格条件 → 关注跟进 → 订阅方案 → 本机持久化 | 待补：从华为开发者后台复制详情页链接 |
+| 研真录 | `YanZhenLu/` | 管综 / 英语二真题备考：年份选卷 → 180 分钟模考 → 逐题助教 → 写作 → 单词本 | 待补：从华为开发者后台复制详情页链接 |
+| 电纪元 | `DianJiYuan/` | 科学学习进度与观察记录：课程、测验、徽章、笔记、周报，全部本机存储 | 待补：从华为开发者后台复制详情页链接 |
 
-- `build-profile.json5` 中的 `keyPassword` / `storePassword` 已替换为占位符，本地签名材料未上传。
-- 图片、字体、HAP/HAR 等二进制资源未上传（纯文本推送通道限制）；需要完整可编译工程请从本地源码目录打包。
-- `apiKey` 字段在源码中为空串，未包含任何真实凭据。
+以上应用均以 HarmonyOS ArkTS / ArkUI 原生实现，无 WebView 壳。
+
+## 仓库结构
+
+- `DEVELOPMENT.md`：开发说明（技术栈、核心模块、数据流、隐私设计）
+- `EVIDENCE.md`：提交记录与核验指引，供百科/审核材料引用
+- `LICENSE`：MIT 许可证
+- 每个应用目录：`entry/src/main/ets/` 为 ArkTS 源码，`AppScope/` 为应用配置，`hvigor/` 为构建配置
+
+## 公开范围与脱敏
+
+- 已剔除：构建产物、依赖包、签名证书/密钥、二进制素材（图片、字体、HAP/HAR）。
+- `build-profile.json5` 中的 `keyPassword` / `storePassword` 已替换为占位符；源码中 `apiKey` 均为空串。
+- 不包含任何账号、Token、密钥、内部系统地址等敏感信息。
+- 完整可编译工程（含二进制资源与正式签名配置）保留在开发者本机，不随本公开仓库分发。
+
+本仓库仅作源码与开发过程的可核验材料；应用上架主体、版本发布记录以华为开发者后台与 AppGallery 官方页面为准。
