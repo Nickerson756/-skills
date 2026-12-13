@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "电纪元应用模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "电纪元主页面"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "电纪元"
+    }
+  ]
+}
